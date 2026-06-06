@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Feather Icons Link -->
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Tailwind custom -->
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-main1: #1F6F5F;
+        --color-main2: #2FA084;
+        --color-main3: #6FCF97;
+        --color-main4: #eeeeee;
+        --color-main5: #c8fad4;
+        --color-main6: #26803c;
+        --color-main7: #e0e0e0;
+        --color-main8: #d0d0d0;
+
+        }
+    </style>
+
+</head>
+<body class="p-o m-0 bg-main4 text-black">
+
+    <!-- Navigation Bar -->
+
+    <nav class="fixed flex items-center gap-3 px-[7%] text-xl sm:text-1.5xl md:text-2xl py-2 sm:py-4 w-full justify-between bg-main3/75 z-200">
+
+        <!-- Logo -->
+
+        <a class="text-main5 font-bold text-xl sm:text-3xl md:text-4xl" href="#home">Resto<span class="text-main2">Ku</span></a>
+
+        <!-- Navigation menu -->
+
+        <div class="absolute top-full -right-full md:static md:top-0 md:right-0 nav-ui w-70 pl-2 md:w-60 bg-white md:bg-auto h-screen md:h-0 md:flex md:flex-row flex-col text-main1 md:items-center gap-6 md:transition-none transition-all md:duration-0 duration-300 text-4xl md:text-[0.95rem]">
+            <a href="#Tentang" class="hover:text-main2 after:block after:pb-0.5 after:mb-4.5 md:after:mb-0 after:border-b after:border-b-main2 after:scale-0 hover:after:scale-100 after:transition transition after:ease-linear ease-linear after:duration-100 duration 100 whitespace-nowrap">Tentang Kami</a>
+            <a href="#Makanan" class="hover:text-main2 after:block after:pb-0.5 after:mb-4.5 md:after:mb-0 after:border-b after:border-b-main2 after:scale-0 hover:after:scale-100 after:transition transition after:ease-linear ease-linear after:duration-100 duration 100">Makanan</a>
+            <a href="#Minuman" class="hover:text-main2 after:block after:pb-0.5 after:mb-4.5 md:after:mb-0 after:border-b after:border-b-main2 after:scale-0 hover:after:scale-100 after:transition transition after:ease-linear ease-linear after:duration-100 duration 100">Minuman</a>
+            <a href="#Kontak" class="hover:text-main2 after:block after:pb-0.5 after:mb-4.5 md:after:mb-0 after:border-b after:border-b-main2 after:scale-0 hover:after:scale-100 after:transition transition after:ease-linear ease-linear after:duration-100 duration 100">Kontak</a>
+        </div>
+
+        <!-- Other Navigation menu -->
+
+        <div class="flex gap-2 text-main1">
+            <a><i data-feather="search" class="hover:text-main2"></i></a>
+            <a><i data-feather="shopping-cart" class="hover:text-main2"></i></a>
+            <a id="menu""><i data-feather="menu" class="hover:text-main2 md:hidden" ></i></a>
+        </div>
+    </nav>
+
+    <!-- Section hero -->
+
+    <section class="min-h-screen flex items-center bg-[url(image/background-hero.jpg)] bg-no-repeat bg-center bg-cover relative after:block after:absolute after:w-full after:h-screen after:bg-linear-to-t after:from-main4 after:from-3% after:to-[rgba(255,255,255,0)] after:to-25%" id="home">
+        <main class="pl-20">
+            <h1 class="text-4xl pb-6 sm:text-5xl md:text-6xl lg:text-7xl w-[80%] sm:w-auto font-bold text-white">Selamat Datang di <span class="text-main1 font-extrabold">Resto<span class="text-main1">Ku</span></span></h1>
+            <p class="w-[70%] sm:w-[40%] text-white">Tempat yang cocok untuk bersantai dan menikmati harimu bersama-sama</p>
+        </main>
+
+    </section>
+
+    <!-- Section "Tentang Kami" -->
+
+    <section id="Tentang">
+        <h2 class="text-center pt-25 font-bold text-3xl text-main1">Tentang Kami</h2>
+        <div class="border mt-7 w-[80%] mx-[10%] p-5 rounded-2xl border-main2 flex justify-between gap-7 flex-wrap md:flex-nowrap bg-[linear-gradient(rgba(255,255,255,0.8),rgba(255,255,255,0.8)),url(image/Tentang-img.jpg)] bg-no-repeat bg-cover bg-position-[50%_50%] transition-all duration-1000 hover:bg-position-[50%_52%]">
+            <div>
+                <img src="image/Tentang-img.jpg" alt="Tentang-kami-img" class="h-60 w-120 sm:h-80 sm:w-150 object-cover object-[50%_65%] transition-all duration-1000 hover:object-[50%_60%] rounded-2xl">
+            </div>
+
+            <div class="text-main2">
+                <h3 class="text-2xl pb-2">Kenapa Memilih <span class="text-main1">RestoKu</span>?</h3>
+                <p>RestoKu merupakan restoran yang telah dipercaya dan diminati oleh berbagai kalangan.</p>
+                <p>Desain restoran yang natural membuat pelanggan merasa nyaman dan tenang.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section "Makanan" -->
+
+    <section class="text-main2" id="Makanan">
+        <h2 class="text-center pt-25 font-bold text-3xl text-main1 mb-5">Menu Makanan</h2>
+        <p class="max-w-150 text-center m-auto">Berbagai Menu Makanan yang kami sediakan dapat membuat anda kembali untuk merasakan lebih dari kami.</p>
+        
+        <div class="flex flex-wrap mt-10 justify-center gap-25">
+            <div class="text-center mx-2">
+                <img src="image/Makanan-1.jpg" alt="Makanan-Buah" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Salad Sehat -</h3>
+                <p>IDR 20K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Makanan-1.jpg" alt="Makanan-Buah" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Salad Sehat -</h3>
+                <p>IDR 20K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Makanan-1.jpg" alt="Makanan-Buah" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Salad Sehat -</h3>
+                <p>IDR 20K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Makanan-1.jpg" alt="Makanan-Buah" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Salad Sehat -</h3>
+                <p>IDR 20K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Makanan-1.jpg" alt="Makanan-Buah" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Salad Sehat -</h3>
+                <p>IDR 20K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Makanan-1.jpg" alt="Makanan-Buah" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Salad Sehat -</h3>
+                <p>IDR 20K</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section "Minuman" -->
+
+    <section class="text-main2" id="Minuman">
+        <h2 class="text-center pt-25 font-bold text-3xl text-main1 mb-5">Menu Minuman</h2>
+        <p class="max-w-150 text-center m-auto">Berbagai Menu Minuman yang kami sediakan juga tidak kalah dari berbagai jenis makanan kami.</p>
+
+        <div class="flex flex-wrap mt-10 justify-center gap-25">
+            <div class="text-center mx-2">
+                <img src="image/Minuman.jpg" alt="Minuman-Matcha" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Iced Matcha -</h3>
+                <p>IDR 15K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Minuman.jpg" alt="Minuman-Matcha" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Iced Matcha -</h3>
+                <p>IDR 15K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Minuman.jpg" alt="Minuman-Matcha" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Iced Matcha -</h3>
+                <p>IDR 15K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Minuman.jpg" alt="Minuman-Matcha" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Iced Matcha -</h3>
+                <p>IDR 15K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Minuman.jpg" alt="Minuman-Matcha" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Iced Matcha -</h3>
+                <p>IDR 15K</p>
+            </div>
+            <div class="text-center mx-2">
+                <img src="image/Minuman.jpg" alt="Minuman-Matcha" class="h-50 w-50 rounded-[50%] transition-all duration-300 hover:scale-105">
+                <h3 class="mt-5 mb-4 text-2xl font-bold">- Iced Matcha -</h3>
+                <p>IDR 15K</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="text-main2" id="Kontak">
+        <h2 class="text-center pt-25 font-bold text-3xl text-main1 mb-5">Kontak Kami</h2>
+        <p class="max-w-150 text-center m-auto">Berbagai masukkan dan saran akan kami terima untuk pengalaman pelanggan yang lebih baik</p>
+
+        <div class="flex mt-8 bg-[linear-gradient(rgba(255,255,255,0.9),rgba(255,255,255,0.9)),url(image/Kontak-bg.jpg)] bg-no-repeat bg-cover bg-position-[50%_50%] w-[86%] mx-[7%] flex-wrap md:flex-nowrap rounded-xl">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63447.48875033433!2d106.69789202266706!3d-6.3333591664612126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69ef9a6f1af8f5%3A0xb6ca921381564bdc!2sKec.%20Pamulang%2C%20Kota%20Tangerang%20Selatan%2C%20Banten!5e0!3m2!1sid!2sid!4v1780717090185!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="flex flex-[1_1_45rem] w-full object-cover h-60 md:h-auto"></iframe>
+
+            <form class="flex-[1_1_45rem] pt-0 md:py-12 px-8 text-center flex flex-col items-center">
+                <div class="flex items-center mt-8 pl-8 bg-main7 w-full rounded-xl transition-all duration-200 hover:scale-105">
+                    <i data-feather="user" ></i>
+                    <input type="text" placeholder="Nama" class="w-full p-8 bg-none">
+                </div>
+                <div class="flex items-center mt-8 pl-8 bg-main7 w-full rounded-xl transition-all duration-200 hover:scale-105">
+                    <i data-feather="mail"></i>
+                    <input type="text" placeholder="Email" class="w-full p-8 bg-none">
+                </div>
+                <div class="flex items-center mt-8 pl-8 bg-main7 w-full rounded-xl transition-all duration-200 hover:scale-105">
+                    <i data-feather="phone"></i>
+                    <input type="text" placeholder="No HP" class="w-full p-8 bg-none">
+                </div>
+                <button type="submit" class="mt-12 block py-4 px-12 text-main5 bg-main3 cursor-pointer rounded-xl transition-all duration-200 hover:scale-110">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="text-main2 bg-main5 mt-20 text-center py-4">
+        <div class="py-4 flex justify-center gap-4">
+            <a href="#"><i data-feather="instagram" class="hover:text-main1"></i></a>
+            <a href="#"><i data-feather="twitter" class="hover:text-main1"></i></a>
+            <a href="#"><i data-feather="facebook" class="hover:text-main1"></i></a>
+        </div>
+
+        <div class="flex gap-8 justify-center py-4">
+            <a href="#home">Home</a>
+            <a href="#Tentang">Tentang kami</a>
+            <a href="#Makanan">Makanan</a>
+            <a href="#Minuman">Minuman</a>
+            <a href="#Kontak">Kontak</a>
+        </div>
+
+        <div class="pb-8 font-bold">
+            <p>Dibuat oleh <span class="text-main1">Christopher Ericho | 2026</span></p>
+        </div>
+    </footer>
+
+    <!-- Feather Icons -->
+
+    <script>
+        feather.replace();
+    </script>
+
+    <!-- Java Script -->
+
+    <script>
+        const navbarNav = document.querySelector('.nav-ui');
+
+        document.querySelector('#menu').onclick = () => {
+            navbarNav.classList.toggle('right-0')
+            navbarNav.classList.toggle('-right-full')
+        }
+
+    </script>
+</body>
+</html>
